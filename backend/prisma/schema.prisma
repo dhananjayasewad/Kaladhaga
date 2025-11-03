@@ -1,0 +1,12 @@
+// Prisma Schema for Kaladhaga E-commerce
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+// Will add models in next task
